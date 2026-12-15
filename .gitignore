@@ -1,0 +1,21 @@
+# Dependencies and generated output
+node_modules/
+coverage/
+*.log
+npm-debug.log*
+
+# Local credentials and environment settings
+.env
+.env.*
+*.env
+
+# Local shop data may contain customer and transaction details
+data/db.json
+data/*.local.json
+data/*.tmp.json
+data/*.bak.json
+
+# Editor and operating system files
+.DS_Store
+Thumbs.db
+*.bak

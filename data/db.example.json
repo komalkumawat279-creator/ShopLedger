@@ -1,0 +1,47 @@
+{
+  "nextOrderId": 1001,
+  "nextSettlementId": 501,
+  "products": [
+    {
+      "id": 1,
+      "sku": "DEMO-001",
+      "name": "Sample Rice 1kg",
+      "category": "Staples & Grains",
+      "unit": "pkt",
+      "hsn": "1006",
+      "price": 100,
+      "stock": 10,
+      "reserved": 0,
+      "reorderLevel": 2
+    },
+    {
+      "id": 2,
+      "sku": "DEMO-002",
+      "name": "Sample Tea 250g",
+      "category": "Beverages & Packaged",
+      "unit": "pkt",
+      "hsn": "0902",
+      "price": 80,
+      "stock": 10,
+      "reserved": 0,
+      "reorderLevel": 2
+    }
+  ],
+  "orders": [],
+  "customers": [
+    {
+      "id": 1,
+      "name": "Demo Khata Customer",
+      "phone": "",
+      "type": "Retail",
+      "gstin": "",
+      "creditLimit": 5000,
+      "openingBalance": 0,
+      "totalBilled": 0,
+      "totalSettled": 0,
+      "balance": 0
+    }
+  ],
+  "settlements": [],
+  "auditLog": []
+}
